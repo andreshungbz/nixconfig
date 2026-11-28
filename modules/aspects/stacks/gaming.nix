@@ -31,7 +31,7 @@
 
         users.users.${user.userName}.packages = with pkgs; [
           appimage-run
-          dusklight
+          # dusklight
           moonlight-qt
           prismlauncher
 
