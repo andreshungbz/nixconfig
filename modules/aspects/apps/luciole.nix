@@ -15,7 +15,17 @@
         imports = [ inputs.luciole.nixosModules.default ];
 
         programs.luciole.enable = true;
-        services.gvfs.enable = true;
+
+        environment = {
+          systemPackages = with pkgs; [
+            udiskie
+          ];
+        };
+
+        services = {
+          gvfs.enable = true;
+          udisks2.enable = true;
+        };
       };
 
     homeManager =
