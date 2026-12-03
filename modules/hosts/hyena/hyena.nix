@@ -32,7 +32,7 @@
             # { app = "/System/Applications/News.app"; }
             { app = "/System/Applications/Photos.app"; }
             # { app = "/Applications/Eagle.app"; }
-            { app = "/System/Applications/Books.app"; }
+            # { app = "/System/Applications/Books.app"; }
             { app = "/System/Applications/Music.app"; }
             { app = "/System/Applications/Messages.app"; }
             { app = "/Applications/WhatsApp.app"; }
@@ -43,7 +43,7 @@
             { app = "/Applications/Visual Studio Code.app"; }
             # { app = "/Applications/Obsidian.app"; }
             { app = "/Users/${user.userName}/Applications/Home Manager Apps/kitty.app"; }
-            { app = "/Applications/UTM.app"; }
+            # { app = "/Applications/UTM.app"; }
           ];
         };
     };
