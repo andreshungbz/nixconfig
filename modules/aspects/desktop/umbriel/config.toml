@@ -364,9 +364,9 @@ match.app_id = "^obs$"
 background_render = true
 
 [[window_rule]]
-match.app_id = "^(signal|org\\.telegram\\.desktop|discord(-ptb|-canary)?|vesktop)$"
+match.app_id = "^(signal|org\\.telegram\\.desktop|discord(-ptb|-canary)?|vesktop|zapfast)$"
 default_workspace = "chat"
-default_scrolling_extent = 0.5
+default_scrolling_extent = 0.33333
 default_focused = false
 
 [[window_rule]]
@@ -389,7 +389,7 @@ default_focused = false
 
 [[window_rule]]
 match.app_id = "^kitty-scratchpad$"
-default_floating_size = { width = 0.6, height = 0.5 }
+default_floating_size = { width = 0.6, height = 0.6 }
 
 # ==============================================================================
 # Scratchpads
