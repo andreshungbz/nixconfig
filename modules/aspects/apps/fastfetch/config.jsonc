@@ -47,8 +47,9 @@
       "type": "kernel"
     },
     {
-      "key": "│ {#38;2;152;238;122}󰏖 packages {#keys}│",
-      "type": "packages"
+      "key": "│ {#38;2;152;238;122}󰩟 local ip {#keys}│",
+      "type": "localip",
+      "showIpv6": false
     },
     {
       "key": "│ {#38;2;105;230;155}󰇄 desktop  {#keys}│",
@@ -89,12 +90,12 @@
       "type": "custom"
     },
     {
-      "key": "│ {#38;2;245;125;215} colors   {#keys}│",
+      "key": "│  colors   │",
       "type": "colors",
       "symbol": "circle"
     },
     {
-      "key": "│ {#38;2;255;118;170}󰎈 media    {#keys}│",
+      "key": "│ 󰎈 media    │",
       "type": "media",
       "format": "{title} - {artist}"
     },
