@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796097184,
-        "narHash": "sha256-ODt8fCTzG7Ijfja5S9j9Ea9Gle0XJrbeVRwuCG58ut8=",
+        "lastModified": 1796352728,
+        "narHash": "sha256-WCJhx2FSyKfD6WUafVV0uQdMSzxHh6deihCY1P5zvRg=",
         "owner": "nix-darwin",
         "repo": "nix-darwin",
-        "rev": "1722c669c27ac41528d73e4933f4bbede026f34b",
+        "rev": "577bc862f3874459327c8b4cdf40c276c7e3f496",
         "type": "github"
       },
       "original": {
@@ -22,11 +22,11 @@
     },
     "den": {
       "locked": {
-        "lastModified": 1796262386,
-        "narHash": "sha256-u5jQ1kA35VAN0PeLIEAvfUiUYUS4xrhGW9WmXqn2qCw=",
+        "lastModified": 1796429018,
+        "narHash": "sha256-h5j75T05Q5cORNlL9xxbyLfrzILbrkvZOIPcwRdIue0=",
         "owner": "denful",
         "repo": "den",
-        "rev": "d3ae8f9d173ff0f156950ea9ed96e42ec3e2a80e",
+        "rev": "dc18e45e2d1c94a54892f6b95a2700991f1b28b3",
         "type": "github"
       },
       "original": {
@@ -115,11 +115,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1796309565,
-        "narHash": "sha256-iWVYnOfaPAyAwOsmObU2mZxdvAm70yruQ+hnThl5syw=",
+        "lastModified": 1796442876,
+        "narHash": "sha256-VjVgiw06w0p7noFCoSdJb61D+RtM8mHN+z3WCBzjlGA=",
         "owner": "nix-community",
         "repo": "home-manager",
-        "rev": "782454e2b534532bf0dfbd23227cd9c98a7a7f28",
+        "rev": "40c962e04f1b4b9cc9d3c2cbffd353671569e064",
         "type": "github"
       },
       "original": {
@@ -148,11 +148,11 @@
         "nixpkgs": "nixpkgs"
       },
       "locked": {
-        "lastModified": 1796306256,
-        "narHash": "sha256-3lyfrx2rx/6m5t8RONiluJX8yzhsmJ855YMxpbiF7aU=",
+        "lastModified": 1796418350,
+        "narHash": "sha256-8fSCDJ+CJO0WDLL2DWJpmgWo3XXNoGXAjuxj1AZY77g=",
         "owner": "noctalia-dev",
         "repo": "luciole",
-        "rev": "5bc34ea6fa9532b603a89aba64429eddd84999fb",
+        "rev": "793ec86fee62f35a057785e106a3e7b38516ff5d",
         "type": "github"
       },
       "original": {
@@ -283,11 +283,11 @@
         "nixpkgs": "nixpkgs_4"
       },
       "locked": {
-        "lastModified": 1796308885,
-        "narHash": "sha256-AgWh533n5pJnoT09xe73wKRWcVpMvsR3vMveDh0NvDQ=",
+        "lastModified": 1796393461,
+        "narHash": "sha256-6HOX1VaaED+4PUlTkJTtDDi7NO59TFObTVfbjsy11fc=",
         "owner": "noctalia-dev",
         "repo": "noctalia",
-        "rev": "8edd53891a96a290d8ee4a0fc0e9ae610477ccf2",
+        "rev": "16e4fbe501dfc93813905a981a6b9e8724870577",
         "type": "github"
       },
       "original": {
@@ -375,11 +375,11 @@
         "xdg-desktop-portal-umbriel": "xdg-desktop-portal-umbriel"
       },
       "locked": {
-        "lastModified": 1796311250,
-        "narHash": "sha256-WMiCUm+ty/FpMR47/3IdaZDxPxgrvikYhV/dEtpRJDA=",
+        "lastModified": 1796447671,
+        "narHash": "sha256-iuXc5Pr3dUl2J+eQyU1SLLaWwz67gJBUpHoGCdRn2Zg=",
         "owner": "noctalia-dev",
         "repo": "umbriel",
-        "rev": "4681043f0d217383012c545cb94c97d367ef4e0b",
+        "rev": "53855f03e46ffa72497333192405df2024da7624",
         "type": "github"
       },
       "original": {
