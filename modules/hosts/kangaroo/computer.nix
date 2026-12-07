@@ -10,23 +10,23 @@
 
         boot.loader = {
           efi.canTouchEfiVariables = true;
-          systemd-boot.enable = false;
           timeout = 5;
 
-          grub = {
+          systemd-boot = {
             enable = true;
-            device = "nodev";
-            efiSupport = true;
-            efiInstallAsRemovable = false;
-            useOSProber = true;
-            fontSize = 24;
-            font = "${pkgs.nerd-fonts.jetbrains-mono}/share/fonts/truetype/NerdFonts/JetBrainsMono/JetBrainsMonoNerdFont-Regular.ttf";
-            gfxmodeEfi = "2560x1440";
-            extraEntries = ''
-              menuentry "Enter BIOS Setup" {
-                fwsetup
-              }
-            '';
+            editor = false;
+            consoleMode = "max";
+            configurationLimit = 5;
+            edk2-uefi-shell.enable = true;
+            memtest86.enable = true;
+            netbootxyz.enable = true;
+
+            windows = {
+              "windows" = {
+                title = "Windows 11";
+                efiDeviceHandle = "FS1";
+              };
+            };
           };
         };
 
