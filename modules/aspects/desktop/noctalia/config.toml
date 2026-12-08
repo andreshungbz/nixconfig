@@ -1,4 +1,6 @@
 [audio]
+enable_notification_sounds = false
+enable_screenshot_sounds = false
 spectrum_frame_rate = 144
 
 [bar]
@@ -9,8 +11,8 @@ order = [ "main" ]
     center = [ "clock", "control-center", "date" ]
     end = [
         "media",
-        "weather",
         "tray",
+        "weather",
         "notifications",
         "clipboard",
         "notes",
@@ -18,19 +20,21 @@ order = [ "main" ]
         "volume",
         "widget",
         "battery",
+        "bar",
+        "bar_2",
         "nix-monitor"
     ]
     margin_edge = 10
     margin_ends = 10
     radius = 5
-    start = [ "bar", "launcher", "workspaces" ]
+    start = [ "launcher", "workspaces" ]
     thickness = 30
 
         [bar.main.monitor.DP-2]
-        center = [ "clock", "control-center", "date" ]
+        center = [ "workspaces" ]
         end = [ "group:g1" ]
         position = "bottom"
-        start = [ "launcher", "workspaces" ]
+        start = [ "control-center", "clock", "privacy", "audio_visualizer" ]
 
             [[bar.main.monitor.DP-2.capsule_group]]
             accordion = false
@@ -39,7 +43,7 @@ order = [ "main" ]
             enabled = true
             fill = "surface_container"
             id = "g1"
-            members = [ "network_rx", "ram", "temp" ]
+            members = [ "network_rx", "network_tx", "ram", "temp" ]
             opacity = 1.0
             padding = 6.0
 
@@ -71,10 +75,21 @@ width = 900
     show_events_location = true
     show_week_numbers = true
 
+[desktop_widgets]
+schema_version = 2
+widget_order = []
+
+    [desktop_widgets.grid]
+    cell_size = 16
+    major_interval = 4
+    visible = true
+
+    [desktop_widgets.widget]
+
 [dock]
 active_monitor_only = true
 auto_hide = true
-enabled = true
+enabled = false
 icon_size = 36
 radius = 5
 reserve_space = false
@@ -83,6 +98,7 @@ reserve_space = false
 address = "Belmopan, Belize"
 
 [lockscreen]
+blurred_desktop = true
 transition = [ "pixel" ]
 transition_duration = 1000
 
@@ -93,8 +109,9 @@ widget_order = [
     "lockscreen-login-box@DP-1",
     "lockscreen-login-box@DP-2",
     "lockscreen-widget-0000000000000001",
-    "lockscreen-widget-0000000000000002",
-    "lockscreen-widget-0000000000000003"
+    "lockscreen-widget-0000000000000003",
+    "lockscreen-widget-0000000000000004",
+    "lockscreen-widget-0000000000000005"
 ]
 
     [lockscreen_widgets.grid]
@@ -105,8 +122,8 @@ widget_order = [
     [lockscreen_widgets.widget."lockscreen-login-box@DP-1"]
     box_height = 196.0
     box_width = 810.0
-    cx = 1024.0
-    cy = 970.0
+    cx = 464.0
+    cy = 638.0
     output = "DP-1"
     placement_height = 1152.0
     placement_width = 2048.0
@@ -163,8 +180,8 @@ widget_order = [
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000001]
     box_height = 416.0
     box_width = 608.0
-    cx = 1125.0
-    cy = 592.0
+    cx = 560.0
+    cy = 272.0
     output = "DP-1"
     placement_height = 1152.0
     placement_width = 2048.0
@@ -183,15 +200,40 @@ widget_order = [
     type = "clock"
 
     [lockscreen_widgets.widget.lockscreen-widget-0000000000000003]
-    box_height = 224.0
+    box_height = 176.0
     box_width = 176.0
-    cx = 712.0
-    cy = 688.0
+    cx = 152.0
+    cy = 392.0
     output = "DP-1"
     placement_height = 1152.0
     placement_width = 2048.0
     rotation = 0.0
     type = "noctalia/timer:desktop"
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000004]
+    box_height = 80.0
+    box_width = 176.0
+    cx = 152.0
+    cy = 104.0
+    output = "DP-1"
+    placement_height = 1152.0
+    placement_width = 2048.0
+    rotation = 0.0
+    type = "clock"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000004.settings]
+        format = "{:%-I:%M %p}"
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000005]
+    box_height = 128.0
+    box_width = 176.0
+    cx = 152.0
+    cy = 224.0
+    output = "DP-1"
+    placement_height = 1152.0
+    placement_width = 2048.0
+    rotation = 0.0
+    type = "rylos/tailnet:desktop"
 
 [notification]
 background_opacity = 0.79999998211860657
@@ -217,7 +259,8 @@ enabled = [
     "noctalia/translator",
     "avivbintangaringga/nix-monitor",
     "vavadik/headsetcontrol",
-    "noctalia/umbriel-companion"
+    "noctalia/umbriel-companion",
+    "rylos/tailnet"
 ]
 
     [[plugins.source]]
@@ -231,7 +274,7 @@ enabled = [
     name = "community"
 
 [shell]
-avatar_path = "/home/packet/Pictures/nixconfig-avatars/mr-fox-02.png"
+avatar_path = "/home/packet/Pictures/nixconfig-avatars/mr-fox-01.png"
 circular_avatar = false
 clipboard_confirm_clear_history = false
 corner_radius_scale = 0.5000000074505806
@@ -300,11 +343,21 @@ transition_on_startup = true
 [weather]
 unit = "imperial"
 
+[widget.audio_visualizer]
+bands = 32
+centered = false
+mirrored = false
+width = 200
+
 [widget.bar]
 type = "noctalia/umbriel-companion:bar"
 
+[widget.bar_2]
+show_count = false
+type = "rylos/tailnet:bar"
+
 [widget.clock]
-format = "{:%-I:%M %p %a}"
+format = "{:%-I:%M %p}"
 
 [widget.control-center]
 anchor = true
@@ -316,8 +369,10 @@ format = "{:%e %b %Y}"
 [widget.media]
 hide_artist = true
 hide_when_no_media = true
+max_length = 256
+min_length = 0
 show_progress = true
-title_scroll = "on_hover"
+title_scroll = "always"
 
 [widget.network]
 show_label = false
@@ -356,4 +411,5 @@ show_condition = false
 type = "vavadik/headsetcontrol:widget"
 
 [widget.workspaces]
+labels_only_when_occupied = true
 max_label_chars = 4
