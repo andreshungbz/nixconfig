@@ -3,7 +3,7 @@
   pkt.desktop-apps = {
     includes = [
       <pkt/bitwarden>
-      <pkt/davinci-resolve>
+      # <pkt/davinci-resolve>
       <pkt/flatpak>
       <pkt/headsetcontrol>
       <pkt/kitty>
