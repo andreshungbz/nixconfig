@@ -353,7 +353,7 @@ default_pinned = true
 
 [[window_rule]]
 match.app_id = "^steam_app_.*$"
-confine_pointer = true
+confine_pointer = false
 
 [[window_rule]]
 match.app_id = "^virt-manager$"
