@@ -73,6 +73,7 @@
           "helium-browser"
           "iina"
           "microsoft-edge"
+          "moonfin"
           "obs"
           "obsidian"
           "qbittorrent"
