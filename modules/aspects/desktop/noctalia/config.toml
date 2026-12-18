@@ -7,7 +7,7 @@ spectrum_frame_rate = 144
 order = [ "main" ]
 
     [bar.main]
-    background_opacity = 0.79999998211860657
+    background_opacity = 0.7999999821186066
     center = [ "clock", "control-center", "date" ]
     end = [
         "media",
@@ -20,6 +20,7 @@ order = [ "main" ]
         "volume",
         "widget",
         "battery",
+        "current",
         "bar",
         "bar_2",
         "nix-monitor"
@@ -236,13 +237,13 @@ widget_order = [
     type = "rylos/tailnet:desktop"
 
 [notification]
-background_opacity = 0.79999998211860657
+background_opacity = 0.7999999821186066
 monitors = [ "DP-1" ]
 offset_x = 10
 offset_y = 10
 
 [osd]
-background_opacity = 0.79999998211860657
+background_opacity = 0.7999999821186066
 border = false
 monitors = [ "DP-2" ]
 offset_x = 10
@@ -260,7 +261,8 @@ enabled = [
     "avivbintangaringga/nix-monitor",
     "vavadik/headsetcontrol",
     "noctalia/umbriel-companion",
-    "rylos/tailnet"
+    "rylos/tailnet",
+    "thaer99ob/default-apps"
 ]
 
     [[plugins.source]]
@@ -331,14 +333,17 @@ transition = [ "pixel" ]
 transition_duration = 1000
 transition_on_startup = true
 
+    [wallpaper.default]
+    path = "/home/packet/Pictures/Wallpapers/nixconfig-wallpapers/bunnies-road.png"
+
     [wallpaper.last]
-    path = "/home/packet/Pictures/Wallpapers/nixconfig-wallpapers/cobalt-core-2.png"
+    path = "/home/packet/Pictures/Wallpapers/nixconfig-wallpapers/bunnies-road.png"
 
     [wallpaper.monitors.DP-1]
-    path = "/home/packet/Pictures/Wallpapers/nixconfig-wallpapers/cobalt-core-2.png"
+    path = "/home/packet/Pictures/Wallpapers/nixconfig-wallpapers/bunnies-road.png"
 
     [wallpaper.monitors.DP-2]
-    path = "/home/packet/Pictures/Wallpapers/vertical/cobalt-core-1.png"
+    path = "/home/packet/Pictures/Wallpapers/nixconfig-wallpapers/bunnies-road.png"
 
 [weather]
 unit = "imperial"
@@ -362,6 +367,9 @@ format = "{:%-I:%M %p}"
 [widget.control-center]
 anchor = true
 glyph = "paw-filled"
+
+[widget.current]
+type = "thaer99ob/default-apps:current"
 
 [widget.date]
 format = "{:%e %b %Y}"
