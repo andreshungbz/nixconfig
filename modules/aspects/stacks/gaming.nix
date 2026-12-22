@@ -34,6 +34,7 @@
           dusklight
           moonlight-qt
           prismlauncher
+          r2modman
 
           # emulators
           azahar
