@@ -28,7 +28,6 @@
           powershell
           texliveFull
           tldr
-          tree
           wakatime-cli
           wget
 
@@ -41,9 +40,6 @@
           # game development
           godot
           godot-mono
-
-          # digital logic
-          logisim-evolution
         ];
       };
 
@@ -64,9 +60,6 @@
           tree
           wakatime-cli
           wget
-
-          # digital logic
-          logisim-evolution
         ];
 
         homebrew = {
