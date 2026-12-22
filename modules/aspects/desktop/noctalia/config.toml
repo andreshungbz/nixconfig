@@ -8,34 +8,32 @@ order = [ "main" ]
 
     [bar.main]
     background_opacity = 0.7999999821186066
-    center = [ "clock", "control-center", "date" ]
+    center = [ "media", "group:g1", "bar_3" ]
     end = [
-        "media",
         "tray",
         "weather",
         "notifications",
         "clipboard",
         "notes",
+        "current",
+        "bar",
         "network",
         "volume",
         "widget",
         "battery",
-        "current",
-        "bar",
-        "bar_2",
         "nix-monitor"
     ]
     margin_edge = 10
     margin_ends = 10
     radius = 5
-    start = [ "launcher", "workspaces" ]
+    start = [ "launcher", "workspaces", "audio_visualizer" ]
     thickness = 30
 
         [bar.main.monitor.DP-2]
-        center = [ "workspaces" ]
-        end = [ "group:g1" ]
+        center = [ "network_rx", "network_tx", "ram", "temp", "cat" ]
+        end = [ "recorder", "group:g1" ]
         position = "bottom"
-        start = [ "control-center", "clock", "privacy", "audio_visualizer" ]
+        start = [ "launcher", "workspaces", "privacy" ]
 
             [[bar.main.monitor.DP-2.capsule_group]]
             accordion = false
@@ -44,9 +42,20 @@ order = [ "main" ]
             enabled = true
             fill = "surface_container"
             id = "g1"
-            members = [ "network_rx", "network_tx", "ram", "temp" ]
+            members = [ "clock", "date", "control-center" ]
             opacity = 1.0
             padding = 6.0
+
+        [[bar.main.capsule_group]]
+        accordion = false
+        accordion_direction = "end"
+        border_width = 1.0
+        enabled = true
+        fill = "surface_container"
+        id = "g1"
+        members = [ "clock", "control-center", "date" ]
+        opacity = 1.0
+        padding = 6.0
 
 [bluetooth]
 connection_notifications = true
@@ -261,8 +270,10 @@ enabled = [
     "avivbintangaringga/nix-monitor",
     "vavadik/headsetcontrol",
     "noctalia/umbriel-companion",
-    "rylos/tailnet",
-    "thaer99ob/default-apps"
+    "thaer99ob/default-apps",
+    "noctalia/lyrics",
+    "noctalia/screen_recorder",
+    "dotnetrob/cat"
 ]
 
     [[plugins.source]]
@@ -349,10 +360,10 @@ transition_on_startup = true
 unit = "imperial"
 
 [widget.audio_visualizer]
-bands = 32
+bands = 28
 centered = false
 mirrored = false
-width = 200
+width = 180
 
 [widget.bar]
 type = "noctalia/umbriel-companion:bar"
@@ -360,6 +371,16 @@ type = "noctalia/umbriel-companion:bar"
 [widget.bar_2]
 show_count = false
 type = "rylos/tailnet:bar"
+
+[widget.bar_3]
+auto_size = true
+hide_when_loading = true
+hide_when_no_lyrics = true
+type = "noctalia/lyrics:bar"
+
+[widget.cat]
+cat_size = 32
+type = "dotnetrob/cat:cat"
 
 [widget.clock]
 format = "{:%-I:%M %p}"
@@ -386,6 +407,11 @@ title_scroll = "always"
 show_label = false
 
 [widget.network_rx]
+network_speed_compact = true
+visualization = "none"
+
+[widget.network_tx]
+network_speed_compact = true
 visualization = "none"
 
 [widget.nix-monitor]
@@ -397,6 +423,9 @@ type = "noctalia/notes:notes"
 
 [widget.ram]
 visualization = "none"
+
+[widget.recorder]
+type = "noctalia/screen_recorder:recorder"
 
 [widget.sysmon]
 stat = "cpu_temp"
@@ -413,7 +442,7 @@ drawer_columns = 4
 show_label = false
 
 [widget.weather]
-show_condition = false
+show_condition = true
 
 [widget.widget]
 type = "vavadik/headsetcontrol:widget"
