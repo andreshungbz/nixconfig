@@ -17,7 +17,7 @@
 
         environment.systemPackages = [
           inputs.noctalia.packages.${pkgs.stdenv.hostPlatform.system}.default
-          gpu-screen-recorder
+          pkgs.gpu-screen-recorder
         ];
 
         services = {
