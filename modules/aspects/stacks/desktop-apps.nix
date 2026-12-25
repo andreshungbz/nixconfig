@@ -8,7 +8,7 @@
       <pkt/headsetcontrol>
       <pkt/kitty>
       <pkt/openrazer>
-      <pkt/proton>
+      # <pkt/proton>
       <pkt/sunshine>
       <pkt/tailscale>
     ];
