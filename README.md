@@ -113,7 +113,7 @@ For nix-darwin and home-manager (standalone) systems, the default shell can be s
 echo "$(which fish)" | sudo tee -a /etc/shells && chsh -s "$(which fish)"
 ```
 
-When dual-booting NixOS with Windows, run another rebuild so that grub can detect the Windows partition and add it to the boot menu. Windows should also be configured to use UTC, so that there isn't a time mismatch when switching between the two operating systems. See https://wiki.archlinux.org/title/System_time#UTC_in_Microsoft_Windows
+When dual-booting NixOS with Windows and using `grub`, run another rebuild so that grub can detect the Windows partition and add it to the boot menu. Windows should also be configured to use UTC, so that there isn't a time mismatch when switching between the two operating systems. See https://wiki.archlinux.org/title/System_time#UTC_in_Microsoft_Windows
 
 </details>
 
