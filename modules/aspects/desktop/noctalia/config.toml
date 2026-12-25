@@ -31,7 +31,7 @@ order = [ "main" ]
 
         [bar.main.monitor.DP-2]
         center = [ "network_rx", "network_tx", "ram", "temp", "cat" ]
-        end = [ "recorder", "group:g1" ]
+        end = [ "color_picker", "bar_4", "recorder", "group:g1" ]
         position = "bottom"
         start = [ "launcher", "workspaces", "privacy" ]
 
@@ -73,6 +73,10 @@ event_time_format = "{:%-I:%M %p}"
     type = "google"
 
     [calendar.account.ub_google]
+    calendars = [
+        "2018118240@ub.edu.bz",
+        "c_e18aaa44dc6efbf04eff08969515f70b788f22ed7af4de9036b1c6917911e533@group.calendar.google.com"
+    ]
     name = "UB"
     type = "google"
 
@@ -121,7 +125,8 @@ widget_order = [
     "lockscreen-widget-0000000000000001",
     "lockscreen-widget-0000000000000003",
     "lockscreen-widget-0000000000000004",
-    "lockscreen-widget-0000000000000005"
+    "lockscreen-widget-0000000000000005",
+    "lockscreen-widget-0000000000000006"
 ]
 
     [lockscreen_widgets.grid]
@@ -244,6 +249,20 @@ widget_order = [
     placement_width = 2048.0
     rotation = 0.0
     type = "rylos/tailnet:desktop"
+
+    [lockscreen_widgets.widget.lockscreen-widget-0000000000000006]
+    box_height = 144.0
+    box_width = 176.0
+    cx = 152.0
+    cy = 224.0
+    output = "DP-1"
+    placement_height = 1152.0
+    placement_width = 2048.0
+    rotation = 0.0
+    type = "clock"
+
+        [lockscreen_widgets.widget.lockscreen-widget-0000000000000006.settings]
+        clock_style = "analog"
 
 [notification]
 background_opacity = 0.7999999821186066
@@ -377,6 +396,9 @@ auto_size = true
 hide_when_loading = true
 hide_when_no_lyrics = true
 type = "noctalia/lyrics:bar"
+
+[widget.bar_4]
+type = "noctalia/timer:bar"
 
 [widget.cat]
 cat_size = 32
