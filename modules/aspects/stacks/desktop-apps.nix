@@ -25,7 +25,6 @@
         users.users.${user.userName}.packages = with pkgs; [
           # https://apps.gnome.org/
           baobab
-          eyedropper
           gnome-calculator
           gnome-characters
           gnome-disk-utility
@@ -36,8 +35,6 @@
           loupe
           papers
 
-          # anki
-          # brave
           discord
           discord-canary
           discord-ptb
@@ -48,9 +45,7 @@
           localsend
           microsoft-edge
           moonfin
-          obsidian
           obs-studio
-          # onlyoffice-desktopeditors # https://github.com/NixOS/nixpkgs/issues/410814
           qbittorrent
           signal-desktop
           telegram-desktop
