@@ -47,6 +47,7 @@
           libreoffice
           localsend
           microsoft-edge
+          moonfin
           obsidian
           obs-studio
           # onlyoffice-desktopeditors # https://github.com/NixOS/nixpkgs/issues/410814
