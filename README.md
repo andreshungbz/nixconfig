@@ -2,19 +2,21 @@
 
 This repository contains my dentritic Nix configurations for a variety of hosts using the aspect-oriented [Den](https://den.denful.dev/) Nix framework. Aspects are defined in the `modules/aspects` directory and are often grouped in `modules/aspects/stacks`. These are included in the various home and host configurations, defined in `modules/homes` and `modules/hosts`, respectively. The `dotfiles` directory contains miscellaneous configuration files that are not integrated with Nix.
 
+Feel free to derive my configuration for your own use. Some useful evaluation notes can be found in the [Den Configuration Audit community survey entry](https://den-showcase.json64.dev/configs/andreshungbz/nixconfig/).
+
 ## Showcase
 
 ### `kangaroo`
 
-[NixOS](https://nixos.org/) AMD gaming desktop running [Umbriel](https://noctalia.dev/umbriel)/[Niri](https://github.com/niri-wm/niri) and [Noctalia](https://noctalia.dev/), testable with the `nix run .#vm-kangaroo` command.
+[NixOS](https://nixos.org/) AMD gaming desktop running [Umbriel](https://noctalia.dev/umbriel)/[Niri](https://github.com/niri-wm/niri) and [Noctalia](https://noctalia.dev/).
 
-![Screenshot of the kangaroo desktop.](./assets/screenshots/2026-11-28-kangaroo.png)
+![Screenshot of the kangaroo desktop.](./assets/screenshots/2026-12-25-kangaroo.png)
 
 ### `hyena`
 
 [nix-darwin](https://github.com/nix-darwin/nix-darwin) M1 MacBook Air laptop with settings configured and [Homebrew](https://brew.sh/) installed.
 
-![Screenshot of the hyena desktop.](./assets/screenshots/2026-06-14-hyena.png)
+![Screenshot of the hyena desktop.](./assets/screenshots/2026-12-25-hyena.png)
 
 ## General Installation Steps
 
@@ -123,6 +125,10 @@ When dual-booting NixOS with Windows, run another rebuild so that grub can detec
 | nix-darwin Rebuild   | `nh darwin switch --ask`                       | `sudo darwin-rebuild switch --flake .#hyena`         |
 | home-manager Rebuild | `nh home switch --ask -c packet@aarch64-linux` | `home-manager switch --flake .#packet@aarch64-linux` |
 | Garbage Collection   | `nh clean all --ask`                           | `sudo nix-collect-garbage -d`                        |
+
+| Action           | Command                 |
+| ---------------- | ----------------------- |
+| Test NixOS Build | `nix run .#vm-kangaroo` |
 
 ## Inspirations
 
